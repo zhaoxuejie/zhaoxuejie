@@ -2,39 +2,64 @@
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFFDF9"/>
-      <stop offset="1" stop-color="#F4EDE3"/>
+      <stop offset="1" stop-color="#F1E8DA"/>
     </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.1" fill="#7A3B2A" opacity="0.06"/>
-    </pattern>
-    <clipPath id="card"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+    <clipPath id="card"><rect width="1200" height="400" rx="16"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
     <rect width="1200" height="400" fill="url(#bg)"/>
-    <rect width="1200" height="400" fill="url(#dots)"/>
-    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="17.25" fill="none" stroke="#1F1C1A" stroke-opacity="0.08"/>
-    <circle cx="1200" cy="0" r="90" fill="none" stroke="#C39A6B" opacity="0.18" stroke-width="1.5"/>
-    <circle cx="1200" cy="0" r="150" fill="none" stroke="#C39A6B" opacity="0.09" stroke-width="1.5"/>
-    <g transform="translate(56,40)">
-      <rect width="214" height="34" rx="17" fill="none" stroke="#C39A6B" stroke-opacity="0.85"/>
-      <text x="16" y="23" fill="#7A3B2A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="18" font-weight="700" letter-spacing="1">知识库 · 概念星图</text>
+    <rect width="1200" height="400" filter="url(#grain)" opacity="0.6"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="15.25" fill="none" stroke="#1F1C1A" stroke-opacity="0.1"/>
+    <g stroke="#1F1C1A" stroke-opacity="0.16" stroke-width="1">
+      <path d="M28 28 v12 M28 28 h12"/><path d="M1172 28 v12 M1172 28 h-12"/>
+      <path d="M28 372 v-12 M28 372 h12"/><path d="M1172 372 v-12 M1172 372 h-12"/>
     </g>
-    <text x="56" y="188" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="52" font-weight="700" letter-spacing="1">AI 知识库</text>
-    <text x="56" y="240" fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="26">100 篇概念词条，星图串起双链与前置知识</text>
-    <text x="56" y="288" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20">ai-knowledge.51moqian.com</text>
-    <g stroke="#C39A6B" stroke-width="2" opacity="0.75">
-      <path d="M900 120 L1000 90 L1090 140 M1000 90 L1040 210 M1040 210 L960 260 M900 120 L960 260 M1090 140 L1040 210 M900 240 L960 260" fill="none"/>
-      <circle cx="900" cy="120" r="8" fill="#FFFDF9"/>
-      <circle cx="1090" cy="140" r="7" fill="#FFFDF9"/>
-      <circle cx="1040" cy="210" r="8" fill="#FFFDF9"/>
-      <circle cx="960" cy="260" r="7" fill="#FFFDF9"/>
-      <circle cx="900" cy="240" r="6" fill="#FFFDF9"/>
+
+    <text x="1156" y="356" text-anchor="end" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="300" font-weight="700" fill="#1F1C1A" opacity="0.035">01</text>
+    <text x="1136" y="58" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#8A8078">MOQIAN AI — 01 / 04</text>
+
+    <g transform="translate(56,42)">
+      <rect width="214" height="32" rx="16" fill="none" stroke="#B08A5E" stroke-opacity="0.85"/>
+      <text x="16" y="21" fill="#7A3B2A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="15" font-weight="700" letter-spacing="2">知识库 · 概念星图</text>
     </g>
-    <circle cx="1000" cy="90" r="11" fill="#B8322B"/>
-    <g transform="translate(56,312)">
+
+    <line x1="64" y1="76" x2="1136" y2="76" stroke="#1F1C1A" stroke-opacity="0.12"/>
+    <text x="56" y="172" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="50" font-weight="700" letter-spacing="2">AI 知识库</text>
+    <text x="56" y="218" fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="24">100 篇概念词条，星图串起双链与前置知识</text>
+    <text x="56" y="260" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" letter-spacing="0.5">ai-knowledge.51moqian.com</text>
+    <line x1="64" y1="298" x2="1136" y2="298" stroke="#1F1C1A" stroke-opacity="0.12"/>
+
+    <g>
+      <circle cx="968" cy="190" r="84" fill="none" stroke="#C39A6B" opacity="0.14"/>
+      <circle cx="968" cy="190" r="126" fill="none" stroke="#C39A6B" opacity="0.08" stroke-dasharray="2 7"/>
+      <path d="M772 272 Q956 58 1140 116" fill="none" stroke="#C39A6B" opacity="0.22" stroke-dasharray="1 7"/>
+      <g stroke="#B08A5E" stroke-width="1.2" opacity="0.42">
+        <path d="M812 148 L878 112 M878 112 L944 142 M944 142 L1012 108 M1012 108 L1076 146 M1076 146 L1108 204 M812 148 L846 226 M846 226 L916 236 M916 236 L978 260 M978 260 L1052 236 M1052 236 L1108 204 M944 142 L916 236 M1012 108 L1052 236"/>
+      </g>
+      <g fill="#FFFDF9" stroke="#B08A5E" stroke-width="1.6">
+        <circle cx="812" cy="148" r="5"/>
+        <circle cx="878" cy="112" r="7"/>
+        <circle cx="944" cy="142" r="5.5"/>
+        <circle cx="1076" cy="146" r="6"/>
+        <circle cx="1108" cy="204" r="5"/>
+        <circle cx="846" cy="226" r="5"/>
+        <circle cx="978" cy="260" r="6"/>
+        <circle cx="1052" cy="236" r="7"/>
+      </g>
+      <circle cx="916" cy="236" r="7" fill="#C39A6B" opacity="0.85"/>
+      <circle cx="1012" cy="108" r="17" fill="none" stroke="#B8322B" stroke-opacity="0.3"/>
+      <circle cx="1012" cy="108" r="8" fill="#B8322B"/>
+    </g>
+
+    <g transform="translate(56,316)">
       <g transform="rotate(-4 26 26)">
-        <rect width="52" height="52" rx="6" fill="#B8322B"/>
-        <rect x="6" y="6" width="40" height="40" rx="4" fill="none" stroke="#FFF4EA" stroke-opacity="0.75"/>
+        <rect width="52" height="52" rx="5" fill="#B8322B"/>
+        <rect x="6" y="6" width="40" height="40" rx="3" fill="none" stroke="#FFF4EA" stroke-opacity="0.7"/>
         <text x="26" y="32" text-anchor="middle" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="16" font-weight="700">陌阡</text>
       </g>
     </g>

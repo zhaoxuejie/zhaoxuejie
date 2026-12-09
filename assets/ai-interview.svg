@@ -2,38 +2,64 @@
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFFDF9"/>
-      <stop offset="1" stop-color="#F4EDE3"/>
+      <stop offset="1" stop-color="#F1E8DA"/>
     </linearGradient>
-    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.1" fill="#7A3B2A" opacity="0.06"/>
-    </pattern>
-    <clipPath id="card"><rect width="1200" height="400" rx="18"/></clipPath>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+    <clipPath id="card"><rect width="1200" height="400" rx="16"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
     <rect width="1200" height="400" fill="url(#bg)"/>
-    <rect width="1200" height="400" fill="url(#dots)"/>
-    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="17.25" fill="none" stroke="#1F1C1A" stroke-opacity="0.08"/>
-    <circle cx="1200" cy="0" r="90" fill="none" stroke="#C39A6B" opacity="0.18" stroke-width="1.5"/>
-    <circle cx="1200" cy="0" r="150" fill="none" stroke="#C39A6B" opacity="0.09" stroke-width="1.5"/>
-    <g transform="translate(56,40)">
-      <rect width="170" height="34" rx="17" fill="none" stroke="#C39A6B" stroke-opacity="0.85"/>
-      <text x="16" y="23" fill="#7A3B2A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="18" font-weight="700" letter-spacing="1">面试 · 题库</text>
+    <rect width="1200" height="400" filter="url(#grain)" opacity="0.6"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="15.25" fill="none" stroke="#1F1C1A" stroke-opacity="0.1"/>
+    <g stroke="#1F1C1A" stroke-opacity="0.16" stroke-width="1">
+      <path d="M28 28 v12 M28 28 h12"/><path d="M1172 28 v12 M1172 28 h-12"/>
+      <path d="M28 372 v-12 M28 372 h12"/><path d="M1172 372 v-12 M1172 372 h-12"/>
     </g>
-    <text x="56" y="188" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="52" font-weight="700" letter-spacing="1">AI 面试题库</text>
-    <text x="56" y="240" fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="26">每题拆成：一句话回答、展开细节、追问方向</text>
-    <text x="56" y="288" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20">ai-interview.51moqian.com</text>
-    <g stroke="#C39A6B" stroke-width="2.5" opacity="0.8">
-      <rect x="860" y="128" width="240" height="38" rx="8" fill="none"/>
-      <rect x="860" y="188" width="240" height="38" rx="8" fill="none"/>
-      <rect x="860" y="248" width="240" height="38" rx="8" fill="none"/>
-      <path d="M878 147 H978 M878 207 H958 M878 267 H998" stroke-width="3" stroke-linecap="round"/>
+
+    <text x="1156" y="356" text-anchor="end" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="300" font-weight="700" fill="#1F1C1A" opacity="0.035">02</text>
+    <text x="1136" y="58" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#8A8078">MOQIAN AI — 02 / 04</text>
+
+    <g transform="translate(56,42)">
+      <rect width="170" height="32" rx="16" fill="none" stroke="#B08A5E" stroke-opacity="0.85"/>
+      <text x="16" y="21" fill="#7A3B2A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="15" font-weight="700" letter-spacing="2">面试 · 题库</text>
     </g>
-    <circle cx="1104" cy="112" r="26" fill="none" stroke="#B8322B" stroke-width="3"/>
-    <path d="M1092 112 l9 9 l17 -18" fill="none" stroke="#B8322B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <g transform="translate(56,312)">
+
+    <line x1="64" y1="76" x2="1136" y2="76" stroke="#1F1C1A" stroke-opacity="0.12"/>
+    <text x="56" y="172" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="50" font-weight="700" letter-spacing="2">AI 面试题库</text>
+    <text x="56" y="218" fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="24">每题拆成：一句话回答、展开细节、追问方向</text>
+    <text x="56" y="260" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" letter-spacing="0.5">ai-interview.51moqian.com</text>
+    <line x1="64" y1="298" x2="1136" y2="298" stroke="#1F1C1A" stroke-opacity="0.12"/>
+
+    <g>
+      <text x="1130" y="298" text-anchor="end" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="200" font-weight="700" fill="#1F1C1A" opacity="0.04">Q</text>
+      <g>
+        <rect x="777" y="108" width="214" height="46" rx="10" fill="#1F1C1A" opacity="0.05"/>
+        <rect x="774" y="104" width="214" height="46" rx="10" fill="#FFFDF9" stroke="#E0D3C1" stroke-width="1.2"/>
+        <text x="792" y="132" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#A79C8E">ANSWER</text>
+      </g>
+      <g>
+        <rect x="833" y="172" width="262" height="46" rx="10" fill="#1F1C1A" opacity="0.05"/>
+        <rect x="830" y="168" width="262" height="46" rx="10" fill="#FFFDF9" stroke="#E0D3C1" stroke-width="1.2"/>
+        <text x="848" y="196" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#A79C8E">DETAIL</text>
+      </g>
+      <g>
+        <rect x="789" y="236" width="226" height="46" rx="10" fill="#1F1C1A" opacity="0.05"/>
+        <rect x="786" y="232" width="226" height="46" rx="10" fill="#FFFDF9" stroke="#E0D3C1" stroke-width="1.2"/>
+        <text x="804" y="260" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="1.6" fill="#A79C8E">FOLLOW-UP</text>
+      </g>
+      <path d="M1096 116 L992 132" stroke="#B8322B" stroke-opacity="0.3" stroke-dasharray="3 5" fill="none"/>
+      <circle cx="1112" cy="102" r="19" fill="#B8322B"/>
+      <path d="M1103 102 l7 7 l12 -13" fill="none" stroke="#FFF4EA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g transform="translate(56,316)">
       <g transform="rotate(-4 26 26)">
-        <rect width="52" height="52" rx="6" fill="#B8322B"/>
-        <rect x="6" y="6" width="40" height="40" rx="4" fill="none" stroke="#FFF4EA" stroke-opacity="0.75"/>
+        <rect width="52" height="52" rx="5" fill="#B8322B"/>
+        <rect x="6" y="6" width="40" height="40" rx="3" fill="none" stroke="#FFF4EA" stroke-opacity="0.7"/>
         <text x="26" y="32" text-anchor="middle" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="16" font-weight="700">陌阡</text>
       </g>
     </g>
