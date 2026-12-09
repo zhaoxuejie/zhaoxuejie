@@ -43,7 +43,7 @@
     <td width="100%" align="center"><a href="https://ai-knowledge.51moqian.com/"><img src="assets/ai-knowledge.svg?v=2" width="100%" alt="AI 知识库" title="AI 知识库：100 篇大模型概念词条、9 个分类、265 条关联，构建期生成概念星图，双链可漫游，零运行时依赖。"></a></td>
   </tr>
   <tr>
-    <td width="100%" align="center"><a href="https://ai-interview.51moqian.com/"><img src="assets/ai-interview.svg?v=2" width="100%" alt="AI 面试题库" title="AI 面试题库：把「背答案」换成「讲清楚」——一题一页，先拆考察意图，用流程图与对比表格讲透原理，口述参考后置，先学会再表达。"></a></td>
+    <td width="100%" align="center"><a href="https://ai-interview.51moqian.com/"><img src="assets/ai-interview.svg?v=3" width="100%" alt="AI 面试题库" title="AI 面试题库：把「背答案」换成「讲清楚」——300+ 道题一题一页，覆盖大模型与常见后端考点；先拆考察意图，用流程图与对比表格讲透原理，口述参考后置，先学会再表达。"></a></td>
   </tr>
   <tr>
     <td width="100%" align="center"><a href="https://ai-tools.51moqian.com/"><img src="assets/ai-tools.svg?v=2" width="100%" alt="AI 工具导航" title="AI 工具导航：21 个分类、242 个站点，支持国际 / 国内入口切换、即时搜索与明暗主题。"></a></td>
