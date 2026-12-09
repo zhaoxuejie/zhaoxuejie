@@ -1,67 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="AI 知识库">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="AI 知识库">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <radialGradient id="paper" cx="0.28" cy="0.42" r="0.9">
       <stop offset="0" stop-color="#FFFDF9"/>
-      <stop offset="1" stop-color="#F1E8DA"/>
-    </linearGradient>
-    <filter id="grain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
-    </filter>
-    <clipPath id="card"><rect width="1200" height="400" rx="16"/></clipPath>
+      <stop offset="0.55" stop-color="#F8F2E7"/>
+      <stop offset="1" stop-color="#EFE5D4"/>
+    </radialGradient>
+    <radialGradient id="blush" cx="1" cy="0.4" r="0.55">
+      <stop offset="0" stop-color="#B8322B" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#B8322B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="600" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
-    <rect width="1200" height="400" fill="url(#bg)"/>
-    <rect width="1200" height="400" filter="url(#grain)" opacity="0.6"/>
-    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="15.25" fill="none" stroke="#1F1C1A" stroke-opacity="0.1"/>
-    <g stroke="#1F1C1A" stroke-opacity="0.16" stroke-width="1">
-      <path d="M28 28 v12 M28 28 h12"/><path d="M1172 28 v12 M1172 28 h-12"/>
-      <path d="M28 372 v-12 M28 372 h12"/><path d="M1172 372 v-12 M1172 372 h-12"/>
+    <rect width="1200" height="600" fill="url(#paper)"/>
+    <rect width="1200" height="600" fill="url(#blush)"/>
+    <text x="1190" y="352" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="400" font-weight="700" fill="#1F1C1A" opacity="0.035">知</text>
+    <text x="1078" y="648" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="400" font-weight="700" fill="#1F1C1A" opacity="0.028">识</text>
+
+    <g transform="translate(64,40)">
+      <rect width="40" height="40" rx="7" fill="#B8322B"/>
+      <text x="20" y="28" text-anchor="middle" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="20" font-weight="700">陌</text>
     </g>
+    <text x="116" y="69" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="24" font-weight="700" letter-spacing="2">陌阡</text>
+    <line x1="188" y1="44" x2="188" y2="76" stroke="#1F1C1A" stroke-opacity="0.18"/>
+    <text x="204" y="68" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="18" letter-spacing="1">AI 知识库</text>
+    <text x="1136" y="66" text-anchor="end" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1">100 个词条 · 9 个分类</text>
+    <line x1="64" y1="104" x2="1136" y2="104" stroke="#1F1C1A" stroke-opacity="0.14"/>
 
-    <text x="1156" y="356" text-anchor="end" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="300" font-weight="700" fill="#1F1C1A" opacity="0.035">01</text>
-    <text x="1136" y="58" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#8A8078">MOQIAN AI — 01 / 04</text>
+    <text fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="62" font-weight="700" letter-spacing="1">
+      <tspan x="64" y="252">把大模型的关键概念，</tspan>
+      <tspan x="64" y="336">串成一张<tspan fill="#B8322B">可以漫游的地图</tspan><tspan fill="#B8322B">。</tspan></tspan>
+    </text>
+    <text fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="23" letter-spacing="0.5">
+      <tspan x="64" y="414">从 Transformer 到 RAG，每个术语都讲清是什么、为什么重要、</tspan>
+      <tspan x="64" y="450">怎么工作，以及最容易误解的地方。</tspan>
+    </text>
 
-    <g transform="translate(56,42)">
-      <rect width="214" height="32" rx="16" fill="none" stroke="#B08A5E" stroke-opacity="0.85"/>
-      <text x="16" y="21" fill="#7A3B2A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="15" font-weight="700" letter-spacing="2">知识库 · 概念星图</text>
-    </g>
-
-    <line x1="64" y1="76" x2="1136" y2="76" stroke="#1F1C1A" stroke-opacity="0.12"/>
-    <text x="56" y="172" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="50" font-weight="700" letter-spacing="2">AI 知识库</text>
-    <text x="56" y="218" fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="24">100 篇概念词条，星图串起双链与前置知识</text>
-    <text x="56" y="260" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" letter-spacing="0.5">ai-knowledge.51moqian.com</text>
-    <line x1="64" y1="298" x2="1136" y2="298" stroke="#1F1C1A" stroke-opacity="0.12"/>
-
-    <g>
-      <circle cx="968" cy="190" r="84" fill="none" stroke="#C39A6B" opacity="0.14"/>
-      <circle cx="968" cy="190" r="126" fill="none" stroke="#C39A6B" opacity="0.08" stroke-dasharray="2 7"/>
-      <path d="M772 272 Q956 58 1140 116" fill="none" stroke="#C39A6B" opacity="0.22" stroke-dasharray="1 7"/>
-      <g stroke="#B08A5E" stroke-width="1.2" opacity="0.42">
-        <path d="M812 148 L878 112 M878 112 L944 142 M944 142 L1012 108 M1012 108 L1076 146 M1076 146 L1108 204 M812 148 L846 226 M846 226 L916 236 M916 236 L978 260 M978 260 L1052 236 M1052 236 L1108 204 M944 142 L916 236 M1012 108 L1052 236"/>
-      </g>
-      <g fill="#FFFDF9" stroke="#B08A5E" stroke-width="1.6">
-        <circle cx="812" cy="148" r="5"/>
-        <circle cx="878" cy="112" r="7"/>
-        <circle cx="944" cy="142" r="5.5"/>
-        <circle cx="1076" cy="146" r="6"/>
-        <circle cx="1108" cy="204" r="5"/>
-        <circle cx="846" cy="226" r="5"/>
-        <circle cx="978" cy="260" r="6"/>
-        <circle cx="1052" cy="236" r="7"/>
-      </g>
-      <circle cx="916" cy="236" r="7" fill="#C39A6B" opacity="0.85"/>
-      <circle cx="1012" cy="108" r="17" fill="none" stroke="#B8322B" stroke-opacity="0.3"/>
-      <circle cx="1012" cy="108" r="8" fill="#B8322B"/>
-    </g>
-
-    <g transform="translate(56,316)">
-      <g transform="rotate(-4 26 26)">
-        <rect width="52" height="52" rx="5" fill="#B8322B"/>
-        <rect x="6" y="6" width="40" height="40" rx="3" fill="none" stroke="#FFF4EA" stroke-opacity="0.7"/>
-        <text x="26" y="32" text-anchor="middle" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="16" font-weight="700">陌阡</text>
-      </g>
-    </g>
+    <line x1="64" y1="520" x2="1136" y2="520" stroke="#1F1C1A" stroke-opacity="0.14"/>
+    <text x="64" y="554" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" letter-spacing="1">模型架构 / 训练对齐 / 推理部署 / 检索与智能体</text>
+    <text x="1136" y="554" text-anchor="end" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">ai-knowledge.51moqian.com</text>
   </g>
 </svg>

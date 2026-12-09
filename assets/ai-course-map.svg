@@ -1,77 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="AI 课程地图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="AI 课程地图">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <radialGradient id="paper" cx="0.28" cy="0.42" r="0.9">
       <stop offset="0" stop-color="#FFFDF9"/>
-      <stop offset="1" stop-color="#F1E8DA"/>
-    </linearGradient>
-    <filter id="grain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
-    </filter>
-    <clipPath id="card"><rect width="1200" height="400" rx="16"/></clipPath>
+      <stop offset="0.55" stop-color="#F8F2E7"/>
+      <stop offset="1" stop-color="#EFE5D4"/>
+    </radialGradient>
+    <radialGradient id="blush" cx="1" cy="0.4" r="0.55">
+      <stop offset="0" stop-color="#B8322B" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#B8322B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="600" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
-    <rect width="1200" height="400" fill="url(#bg)"/>
-    <rect width="1200" height="400" filter="url(#grain)" opacity="0.6"/>
-    <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="15.25" fill="none" stroke="#1F1C1A" stroke-opacity="0.1"/>
-    <g stroke="#1F1C1A" stroke-opacity="0.16" stroke-width="1">
-      <path d="M28 28 v12 M28 28 h12"/><path d="M1172 28 v12 M1172 28 h-12"/>
-      <path d="M28 372 v-12 M28 372 h12"/><path d="M1172 372 v-12 M1172 372 h-12"/>
+    <rect width="1200" height="600" fill="url(#paper)"/>
+    <rect width="1200" height="600" fill="url(#blush)"/>
+    <text x="1190" y="352" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="400" font-weight="700" fill="#1F1C1A" opacity="0.035">课</text>
+    <text x="1078" y="648" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="400" font-weight="700" fill="#1F1C1A" opacity="0.028">程</text>
+
+    <g transform="translate(64,40)">
+      <rect width="40" height="40" rx="7" fill="#B8322B"/>
+      <text x="20" y="28" text-anchor="middle" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="20" font-weight="700">陌</text>
     </g>
+    <text x="116" y="69" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="24" font-weight="700" letter-spacing="2">陌阡</text>
+    <line x1="188" y1="44" x2="188" y2="76" stroke="#1F1C1A" stroke-opacity="0.18"/>
+    <text x="204" y="68" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="18" letter-spacing="1">AI 课程地图</text>
+    <text x="1136" y="66" text-anchor="end" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1">Lv0–Lv7 · 8 级路线</text>
+    <line x1="64" y1="104" x2="1136" y2="104" stroke="#1F1C1A" stroke-opacity="0.14"/>
 
-    <text x="1156" y="356" text-anchor="end" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="300" font-weight="700" fill="#1F1C1A" opacity="0.035">04</text>
-    <text x="1136" y="58" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#8A8078">MOQIAN AI — 04 / 04</text>
+    <text fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="62" font-weight="700" letter-spacing="1">
+      <tspan x="64" y="252">从第一个提示词，</tspan>
+      <tspan x="64" y="336">到<tspan fill="#B8322B">能上线的系统</tspan><tspan fill="#B8322B">。</tspan></tspan>
+    </text>
+    <text fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="23" letter-spacing="0.5">
+      <tspan x="64" y="414">Lv0–Lv7 八级 AI 工程师路线：主线、支线与 Boss 项目，</tspan>
+      <tspan x="64" y="450">每一门课、每一章都摊在一页。</tspan>
+    </text>
 
-    <g transform="translate(56,42)">
-      <rect width="170" height="32" rx="16" fill="none" stroke="#B08A5E" stroke-opacity="0.85"/>
-      <text x="16" y="21" fill="#7A3B2A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="15" font-weight="700" letter-spacing="2">课程 · 路线</text>
-    </g>
-
-    <line x1="64" y1="76" x2="1136" y2="76" stroke="#1F1C1A" stroke-opacity="0.12"/>
-    <text x="56" y="172" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="50" font-weight="700" letter-spacing="2">AI 课程地图</text>
-    <text x="56" y="218" fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="24">Lv0–Lv7 八级路线，主线、支线与 Boss 项目</text>
-    <text x="56" y="260" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" letter-spacing="0.5">51moqian.com/course-map</text>
-    <line x1="64" y1="298" x2="1136" y2="298" stroke="#1F1C1A" stroke-opacity="0.12"/>
-
-    <g>
-      <g fill="none" stroke="#C39A6B" stroke-opacity="0.16">
-        <path d="M760 250 C 850 214, 940 274, 1040 226 S 1120 186, 1150 168"/>
-        <path d="M760 282 C 856 250, 946 302, 1046 258 S 1124 220, 1150 204"/>
-        <path d="M760 218 C 844 186, 934 240, 1034 196 S 1118 158, 1150 142"/>
-      </g>
-      <line x1="770" y1="278" x2="1140" y2="278" stroke="#1F1C1A" stroke-opacity="0.14" stroke-dasharray="2 6"/>
-      <path d="M777 260 L828 248 L876 252 L924 224 L972 230 L1020 196 L1068 202 L1116 160" fill="none" stroke="#B08A5E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <g fill="#FFFDF9" stroke="#B08A5E" stroke-width="1.6">
-        <circle cx="777" cy="260" r="5"/>
-        <circle cx="828" cy="248" r="5"/>
-        <circle cx="876" cy="252" r="5"/>
-        <circle cx="924" cy="224" r="5"/>
-        <circle cx="972" cy="230" r="5"/>
-        <circle cx="1020" cy="196" r="5"/>
-        <circle cx="1068" cy="202" r="5"/>
-      </g>
-      <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#8A8078" text-anchor="middle">
-        <text x="777" y="290">LV0</text>
-        <text x="828" y="278">LV1</text>
-        <text x="876" y="282">LV2</text>
-        <text x="924" y="254">LV3</text>
-        <text x="972" y="260">LV4</text>
-        <text x="1020" y="226">LV5</text>
-        <text x="1068" y="232">LV6</text>
-      </g>
-      <circle cx="1116" cy="160" r="15" fill="none" stroke="#B8322B" stroke-opacity="0.3"/>
-      <circle cx="1116" cy="160" r="7" fill="#B8322B"/>
-      <path d="M1116 160 V132 h20 l-6 8 6 8 h-20" fill="#B8322B"/>
-      <text x="1116" y="192" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#8A8078" text-anchor="middle">LV7</text>
-    </g>
-
-    <g transform="translate(56,316)">
-      <g transform="rotate(-4 26 26)">
-        <rect width="52" height="52" rx="5" fill="#B8322B"/>
-        <rect x="6" y="6" width="40" height="40" rx="3" fill="none" stroke="#FFF4EA" stroke-opacity="0.7"/>
-        <text x="26" y="32" text-anchor="middle" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="16" font-weight="700">陌阡</text>
-      </g>
-    </g>
+    <line x1="64" y1="520" x2="1136" y2="520" stroke="#1F1C1A" stroke-opacity="0.14"/>
+    <text x="64" y="554" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" letter-spacing="1">主线 / 支线 / Boss 项目 / 逐级展开</text>
+    <text x="1136" y="554" text-anchor="end" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">51moqian.com/course-map</text>
   </g>
 </svg>
