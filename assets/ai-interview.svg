@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="AI 面试题库">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="AI 面试题库">
   <defs>
     <radialGradient id="paper" cx="0.28" cy="0.42" r="0.9">
       <stop offset="0" stop-color="#FFFDF9"/>
@@ -9,13 +9,13 @@
       <stop offset="0" stop-color="#B8322B" stop-opacity="0.07"/>
       <stop offset="1" stop-color="#B8322B" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="card"><rect width="1200" height="480" rx="14"/></clipPath>
+    <clipPath id="card"><rect width="1200" height="520" rx="14"/></clipPath>
   </defs>
   <g clip-path="url(#card)">
-    <rect width="1200" height="480" fill="url(#paper)"/>
-    <rect width="1200" height="480" fill="url(#blush)"/>
-    <text x="1190" y="288" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="340" font-weight="700" fill="#1F1C1A" opacity="0.035">面</text>
-    <text x="1078" y="550" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="340" font-weight="700" fill="#1F1C1A" opacity="0.028">试</text>
+    <rect width="1200" height="520" fill="url(#paper)"/>
+    <rect width="1200" height="520" fill="url(#blush)"/>
+    <text x="1190" y="312" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="360" font-weight="700" fill="#1F1C1A" opacity="0.035">面</text>
+    <text x="1078" y="596" text-anchor="middle" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="360" font-weight="700" fill="#1F1C1A" opacity="0.028">试</text>
 
     <g transform="translate(64,40)">
       <rect width="40" height="40" rx="7" fill="#B8322B"/>
@@ -25,19 +25,19 @@
     <line x1="188" y1="44" x2="188" y2="76" stroke="#1F1C1A" stroke-opacity="0.18"/>
     <text x="204" y="68" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="18" letter-spacing="1">AI 面试题库</text>
     <text x="1136" y="66" text-anchor="end" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1">每题 3 层 · 全站可搜</text>
-    <line x1="64" y1="96" x2="1136" y2="96" stroke="#1F1C1A" stroke-opacity="0.14"/>
+    <line x1="64" y1="100" x2="1136" y2="100" stroke="#1F1C1A" stroke-opacity="0.14"/>
 
-    <text fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="56" font-weight="700" letter-spacing="1">
-      <tspan x="64" y="226">把每道面试题，</tspan>
-      <tspan x="64" y="298">拆成<tspan fill="#B8322B">能开口讲</tspan>的三层<tspan fill="#B8322B">。</tspan></tspan>
+    <text fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="58" font-weight="700" letter-spacing="1">
+      <tspan x="64" y="238">把每道面试题，</tspan>
+      <tspan x="64" y="314">拆成<tspan fill="#B8322B">能开口讲</tspan>的三层<tspan fill="#B8322B">。</tspan></tspan>
     </text>
     <text fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="22" letter-spacing="0.5">
-      <tspan x="64" y="368">一句话回答、展开细节、追问方向；以大模型为主，</tspan>
-      <tspan x="64" y="400">兼顾编程语言与计算机基础。</tspan>
+      <tspan x="64" y="390">一句话回答、展开细节、追问方向；以大模型为主，</tspan>
+      <tspan x="64" y="424">兼顾编程语言与计算机基础。</tspan>
     </text>
 
-    <line x1="64" y1="438" x2="1136" y2="438" stroke="#1F1C1A" stroke-opacity="0.14"/>
-    <text x="64" y="466" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" letter-spacing="1">大模型 / Java / Python / 数据库 / 网络</text>
-    <text x="1136" y="466" text-anchor="end" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14">ai-interview.51moqian.com</text>
+    <line x1="64" y1="474" x2="1136" y2="474" stroke="#1F1C1A" stroke-opacity="0.14"/>
+    <text x="64" y="506" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" letter-spacing="1">大模型 / Java / Python / 数据库 / 网络</text>
+    <text x="1136" y="506" text-anchor="end" fill="#5C544D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="0.5">ai-interview.51moqian.com</text>
   </g>
 </svg>
