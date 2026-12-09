@@ -24,16 +24,16 @@
     <text x="116" y="69" fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="24" font-weight="700" letter-spacing="2">陌阡</text>
     <line x1="188" y1="44" x2="188" y2="76" stroke="#1F1C1A" stroke-opacity="0.18"/>
     <text x="204" y="68" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="18" letter-spacing="1">AI 面试题库</text>
-    <text x="1136" y="66" text-anchor="end" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1">每题 3 层 · 全站可搜</text>
+    <text x="1136" y="66" text-anchor="end" fill="#8A8078" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="1">一题一页 · 先懂再讲</text>
     <line x1="64" y1="100" x2="1136" y2="100" stroke="#1F1C1A" stroke-opacity="0.14"/>
 
     <text fill="#1F1C1A" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="58" font-weight="700" letter-spacing="1">
-      <tspan x="64" y="238">把每道面试题，</tspan>
-      <tspan x="64" y="314">拆成<tspan fill="#B8322B">能开口讲</tspan>的三层<tspan fill="#B8322B">。</tspan></tspan>
+      <tspan x="64" y="238">把「背答案」</tspan>
+      <tspan x="64" y="314">换成「<tspan fill="#B8322B">讲清楚</tspan>」<tspan fill="#B8322B">。</tspan></tspan>
     </text>
     <text fill="#5C544D" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="22" letter-spacing="0.5">
-      <tspan x="64" y="390">一句话回答、展开细节、追问方向；以大模型为主，</tspan>
-      <tspan x="64" y="424">兼顾编程语言与计算机基础。</tspan>
+      <tspan x="64" y="390">一题一页：先拆考察意图，用流程图、对比表格讲透原理，</tspan>
+      <tspan x="64" y="424">口述参考后置——先学会，再表达。</tspan>
     </text>
 
     <line x1="64" y1="474" x2="1136" y2="474" stroke="#1F1C1A" stroke-opacity="0.14"/>
