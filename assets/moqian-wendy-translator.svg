@@ -12,6 +12,7 @@
   <g clip-path="url(#card)">
     <rect width="760" height="420" fill="url(#bg)"/>
     <rect width="760" height="420" fill="url(#dots)"/>
+    <rect x="0.75" y="0.75" width="758.5" height="418.5" rx="17.25" fill="none" stroke="#FFF8EE" stroke-opacity="0.08"/>
     <circle cx="760" cy="0" r="76" fill="none" stroke="#FFF8EE" opacity="0.16" stroke-width="1.5"/>
     <circle cx="760" cy="0" r="118" fill="none" stroke="#FFF8EE" opacity="0.09" stroke-width="1.5"/>
     <g transform="translate(56,44)">
@@ -20,7 +21,7 @@
     </g>
     <text x="56" y="200" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="44" font-weight="700" letter-spacing="1">温蒂英语</text>
     <text x="56" y="238" fill="#F6E6D0" opacity="0.85" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20">moqian-wendy-translator</text>
-    <text x="56" y="276" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="20">翻译 · 单词本 · AI 对话</text>
+    <text x="56" y="276" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="20">翻译 · 单词本 · AI 对话 · 语音 OCR</text>
     <path d="M548 288 L604 144 L660 288" fill="none" stroke="#D9BF9A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M570 234 H638" fill="none" stroke="#D9BF9A" stroke-width="4" stroke-linecap="round"/>
     <rect x="548" y="312" width="112" height="5" rx="2.5" fill="#FFF8EE" opacity="0.35"/>

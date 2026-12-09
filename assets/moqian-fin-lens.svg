@@ -12,6 +12,7 @@
   <g clip-path="url(#card)">
     <rect width="760" height="420" fill="url(#bg)"/>
     <rect width="760" height="420" fill="url(#dots)"/>
+    <rect x="0.75" y="0.75" width="758.5" height="418.5" rx="17.25" fill="none" stroke="#FFF8EE" stroke-opacity="0.08"/>
     <circle cx="760" cy="0" r="76" fill="none" stroke="#FFF8EE" opacity="0.16" stroke-width="1.5"/>
     <circle cx="760" cy="0" r="118" fill="none" stroke="#FFF8EE" opacity="0.09" stroke-width="1.5"/>
     <g transform="translate(56,44)">
@@ -20,7 +21,7 @@
     </g>
     <text x="56" y="200" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="44" font-weight="700" letter-spacing="1">财报透视</text>
     <text x="56" y="238" fill="#F6E6D0" opacity="0.85" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20">moqian-fin-lens</text>
-    <text x="56" y="276" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="20">20 项指标 · 可溯源</text>
+    <text x="56" y="276" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="20">三表 · 20 项指标 · 每个数字可溯源</text>
     <rect x="480" y="236" width="30" height="56" rx="4" fill="#D9BF9A" opacity="0.3"/>
     <rect x="522" y="188" width="30" height="104" rx="4" fill="#D9BF9A" opacity="0.42"/>
     <rect x="564" y="212" width="30" height="80" rx="4" fill="#D9BF9A" opacity="0.36"/>

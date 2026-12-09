@@ -12,6 +12,7 @@
   <g clip-path="url(#card)">
     <rect width="760" height="420" fill="url(#bg)"/>
     <rect width="760" height="420" fill="url(#dots)"/>
+    <rect x="0.75" y="0.75" width="758.5" height="418.5" rx="17.25" fill="none" stroke="#FFF8EE" stroke-opacity="0.08"/>
     <circle cx="760" cy="0" r="76" fill="none" stroke="#FFF8EE" opacity="0.16" stroke-width="1.5"/>
     <circle cx="760" cy="0" r="118" fill="none" stroke="#FFF8EE" opacity="0.09" stroke-width="1.5"/>
     <g transform="translate(56,44)">
@@ -20,7 +21,7 @@
     </g>
     <text x="56" y="200" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="44" font-weight="700" letter-spacing="1">插件开发教程</text>
     <text x="56" y="238" fill="#F6E6D0" opacity="0.85" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20">dsh-plugin-learning-path</text>
-    <text x="56" y="276" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="20">15 节课 · 4 个实战</text>
+    <text x="56" y="276" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="20">15 节课 · 4 个实战项目 · 零构建</text>
     <polyline points="510,294 588,204 668,254" fill="none" stroke="#D9BF9A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 9" opacity="0.85"/>
     <circle cx="510" cy="294" r="13" fill="#D9BF9A"/>
     <circle cx="588" cy="204" r="13" fill="none" stroke="#D9BF9A" stroke-width="3"/>
