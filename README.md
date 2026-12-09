@@ -21,16 +21,16 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top"><a href="https://github.com/zhaoxuejie/moqian-rag-assistant"><img src="assets/moqian-rag-assistant.svg" width="100%" alt="售后知识助手 moqian-rag-assistant"></a><br><b>售后知识助手</b><br><sub>制造业设备售后问答：RAG 检索 + 证据门 + 引用校验，答案可核验到原文；Docker 一键启动，自带 30 份演示语料。</sub><br><a href="https://github.com/zhaoxuejie/moqian-rag-assistant">查看仓库 →</a></td>
-    <td width="50%" align="center" valign="top"><a href="https://github.com/zhaoxuejie/moqian-cbecom-assistant"><img src="assets/moqian-cbecom-assistant.svg" width="100%" alt="跨境客服智能体 moqian-cbecom-assistant"></a><br><b>跨境客服智能体</b><br><sub>跨境电商售前售后一体：引用问答、订单与物流工具调用、多语言回复，风险话术自动转人工。</sub><br><a href="https://github.com/zhaoxuejie/moqian-cbecom-assistant">查看仓库 →</a></td>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/zhaoxuejie/moqian-rag-assistant"><img src="assets/moqian-rag-assistant.svg" width="100%" alt="售后知识助手 moqian-rag-assistant"></a><br><br><b>售后知识助手</b><br>答案可核验到原文，资料里没有的就明说没有<br><sub><a href="https://github.com/zhaoxuejie/moqian-rag-assistant">查看仓库 →</a></sub></td>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/zhaoxuejie/moqian-cbecom-assistant"><img src="assets/moqian-cbecom-assistant.svg" width="100%" alt="跨境客服智能体 moqian-cbecom-assistant"></a><br><br><b>跨境客服智能体</b><br>售前售后一体，风险话术自动转人工<br><sub><a href="https://github.com/zhaoxuejie/moqian-cbecom-assistant">查看仓库 →</a></sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><a href="https://www.51bilitube.com"><img src="assets/moqian-bilitube.svg" width="100%" alt="B 站 AI 视频榜 moqian-bilitube"></a><br><b>B 站 AI 视频榜</b><br><sub>从 3,652 个 AI 视频里筛出 1,360 个值得看的：分区×时长分位打分，再让模型读弹幕判断讲了什么。</sub><br><a href="https://www.51bilitube.com">在线访问 →</a></td>
-    <td width="50%" align="center" valign="top"><a href="https://github.com/zhaoxuejie/moqian-fin-lens"><img src="assets/moqian-fin-lens.svg" width="100%" alt="财报透视 moqian-fin-lens"></a><br><b>财报透视</b><br><sub>A 股年报 PDF 一键解析成可核对的财务视图：三表、20 项核心指标、11 张趋势图，每个数字溯源到原文页码。</sub><br><a href="https://github.com/zhaoxuejie/moqian-fin-lens">查看仓库 →</a></td>
+    <td width="50%" align="center" valign="top"><a href="https://www.51bilitube.com"><img src="assets/moqian-bilitube.svg" width="100%" alt="B 站 AI 视频榜 moqian-bilitube"></a><br><br><b>B 站 AI 视频榜</b><br>3,652 个视频筛出 1,360 个值得看的<br><sub><a href="https://www.51bilitube.com">在线访问 →</a></sub></td>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/zhaoxuejie/moqian-fin-lens"><img src="assets/moqian-fin-lens.svg" width="100%" alt="财报透视 moqian-fin-lens"></a><br><br><b>财报透视</b><br>三表、20 项指标，数字溯源到页码<br><sub><a href="https://github.com/zhaoxuejie/moqian-fin-lens">查看仓库 →</a></sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><a href="https://github.com/zhaoxuejie/moqian-wendy-translator"><img src="assets/moqian-wendy-translator.svg" width="100%" alt="温蒂英语 moqian-wendy-translator"></a><br><b>温蒂英语</b><br><sub>给女儿做的英语学习应用：翻译、词典、单词本、AI 对话「小语」与单词游戏，支持语音输入与 OCR。</sub><br><a href="https://github.com/zhaoxuejie/moqian-wendy-translator">查看仓库 →</a></td>
-    <td width="50%" align="center" valign="top"><a href="https://zhaoxuejie.github.io/dsh-plugin-learning-path/"><img src="assets/dsh-plugin-learning-path.svg" width="100%" alt="插件开发教程 dsh-plugin-learning-path"></a><br><b>插件开发教程</b><br><sub>DeepSeek Harness 插件开发在线教程：15 节课 + 4 个实战项目 + 发布课，纯静态单页，手机也能看。</sub><br><a href="https://zhaoxuejie.github.io/dsh-plugin-learning-path/">在线学习 →</a></td>
+    <td width="50%" align="center" valign="top"><a href="https://github.com/zhaoxuejie/moqian-wendy-translator"><img src="assets/moqian-wendy-translator.svg" width="100%" alt="温蒂英语 moqian-wendy-translator"></a><br><br><b>温蒂英语</b><br>翻译、单词本、AI 对话与单词游戏<br><sub><a href="https://github.com/zhaoxuejie/moqian-wendy-translator">查看仓库 →</a></sub></td>
+    <td width="50%" align="center" valign="top"><a href="https://zhaoxuejie.github.io/dsh-plugin-learning-path/"><img src="assets/dsh-plugin-learning-path.svg" width="100%" alt="插件开发教程 dsh-plugin-learning-path"></a><br><br><b>插件开发教程</b><br>15 节课 + 4 个实战项目 + 发布课<br><sub><a href="https://zhaoxuejie.github.io/dsh-plugin-learning-path/">在线学习 →</a></sub></td>
   </tr>
 </table>
 
