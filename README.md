@@ -36,6 +36,19 @@
 
 其余 DSH 插件见 [moqian-dsh-plugin-list](https://github.com/zhaoxuejie/moqian-dsh-plugin-list)。协议：`moqian-rag-assistant`、`moqian-cbecom-assistant` 为 Apache-2.0，其余为 MIT。
 
+### 我的 AI 作品
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><b><a href="https://ai-knowledge.51moqian.com/">AI 知识库</a></b><br>100 篇大模型概念词条，概念星图把双链串成学习路径</td>
+    <td width="50%" align="center" valign="top"><b><a href="https://ai-interview.51moqian.com/">AI 面试题库</a></b><br>大模型为主，每题拆成一句话回答、展开细节与追问方向</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top"><b><a href="https://ai-tools.51moqian.com/">AI 工具导航</a></b><br>21 个分类 242 个站点，国际 / 国内入口切换，即时搜索</td>
+    <td width="50%" align="center" valign="top"><b><a href="https://www.51moqian.com/course-map/">AI 课程地图</a></b><br>Lv0–Lv7 八级学习路线，主线、支线与 Boss 项目收在一页</td>
+  </tr>
+</table>
+
 ### 推荐先读
 
 - [Agent Harness 从零手写](https://www.51moqian.com/engineering/agent/agent-harness-from-scratch)
