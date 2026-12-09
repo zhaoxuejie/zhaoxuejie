@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="温蒂英语 moqian-wendy-translator">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#9A7448"/>
-      <stop offset="1" stop-color="#634727"/>
+      <stop offset="0" stop-color="#B9692A"/>
+      <stop offset="1" stop-color="#7A4013"/>
     </linearGradient>
     <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1.1" fill="#FFFFFF" opacity="0.12"/>
