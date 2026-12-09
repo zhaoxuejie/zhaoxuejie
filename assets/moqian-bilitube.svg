@@ -15,16 +15,18 @@
     <circle cx="760" cy="0" r="76" fill="none" stroke="#FFF8EE" opacity="0.16" stroke-width="1.5"/>
     <circle cx="760" cy="0" r="118" fill="none" stroke="#FFF8EE" opacity="0.09" stroke-width="1.5"/>
     <g transform="translate(56,44)">
-      <rect width="158" height="34" rx="17" fill="none" stroke="#E7C9A8" stroke-opacity="0.85"/>
-      <text x="15" y="23" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="20" font-weight="700" letter-spacing="1">内容站点 · B 站</text>
+      <rect width="164" height="32" rx="16" fill="none" stroke="#E7C9A8" stroke-opacity="0.85"/>
+      <text x="14" y="22" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="18" font-weight="700" letter-spacing="1">内容站点 · B 站</text>
     </g>
-    <text x="56" y="216" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="46" font-weight="700" letter-spacing="1">B 站 AI 视频榜</text>
+    <text x="56" y="200" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="44" font-weight="700" letter-spacing="1">B 站 AI 视频榜</text>
+    <text x="56" y="238" fill="#F6E6D0" opacity="0.85" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20">moqian-bilitube</text>
+    <text x="56" y="276" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="20">3,652 筛出 1,360</text>
     <rect x="470" y="112" width="220" height="138" rx="16" fill="none" stroke="#D9BF9A" stroke-width="3"/>
     <path d="M548 148 l64 33 -64 33 z" fill="#FFF8EE" opacity="0.92"/>
     <rect x="470" y="278" width="220" height="6" rx="3" fill="#FFF8EE" opacity="0.2"/>
     <rect x="470" y="278" width="140" height="6" rx="3" fill="#FFF8EE" opacity="0.55"/>
     <circle cx="610" cy="281" r="7" fill="#C8322D"/>
-    <g transform="translate(56,316)">
+    <g transform="translate(56,306)">
       <g transform="rotate(-4 26 26)">
         <rect width="52" height="52" rx="6" fill="#C8322D"/>
         <rect x="6" y="6" width="40" height="40" rx="4" fill="none" stroke="#FFF4EA" stroke-opacity="0.75"/>

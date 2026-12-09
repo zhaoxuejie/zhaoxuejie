@@ -15,15 +15,17 @@
     <circle cx="760" cy="0" r="76" fill="none" stroke="#FFF8EE" opacity="0.16" stroke-width="1.5"/>
     <circle cx="760" cy="0" r="118" fill="none" stroke="#FFF8EE" opacity="0.09" stroke-width="1.5"/>
     <g transform="translate(56,44)">
-      <rect width="188" height="34" rx="17" fill="none" stroke="#E7C9A8" stroke-opacity="0.85"/>
-      <text x="15" y="23" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="20" font-weight="700" letter-spacing="1">家庭项目 · 英语</text>
+      <rect width="172" height="32" rx="16" fill="none" stroke="#E7C9A8" stroke-opacity="0.85"/>
+      <text x="14" y="22" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="18" font-weight="700" letter-spacing="1">家庭项目 · 英语</text>
     </g>
-    <text x="56" y="216" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="46" font-weight="700" letter-spacing="1">温蒂英语</text>
+    <text x="56" y="200" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="44" font-weight="700" letter-spacing="1">温蒂英语</text>
+    <text x="56" y="238" fill="#F6E6D0" opacity="0.85" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20">moqian-wendy-translator</text>
+    <text x="56" y="276" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="20">翻译 · 单词本 · AI 对话</text>
     <path d="M548 288 L604 144 L660 288" fill="none" stroke="#D9BF9A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M570 234 H638" fill="none" stroke="#D9BF9A" stroke-width="4" stroke-linecap="round"/>
     <rect x="548" y="312" width="112" height="5" rx="2.5" fill="#FFF8EE" opacity="0.35"/>
     <path d="M698 112 v22 M687 123 h22" fill="none" stroke="#C8322D" stroke-width="3" stroke-linecap="round"/>
-    <g transform="translate(56,316)">
+    <g transform="translate(56,306)">
       <g transform="rotate(-4 26 26)">
         <rect width="52" height="52" rx="6" fill="#C8322D"/>
         <rect x="6" y="6" width="40" height="40" rx="4" fill="none" stroke="#FFF4EA" stroke-opacity="0.75"/>
