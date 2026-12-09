@@ -40,12 +40,16 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top"><b><a href="https://ai-knowledge.51moqian.com/">AI 知识库</a></b><br>100 篇大模型概念词条，概念星图把双链串成学习路径</td>
-    <td width="50%" align="center" valign="top"><b><a href="https://ai-interview.51moqian.com/">AI 面试题库</a></b><br>大模型为主，每题拆成一句话回答、展开细节与追问方向</td>
+    <td width="100%"><a href="https://ai-knowledge.51moqian.com/"><img src="assets/ai-knowledge.svg" width="100%" alt="AI 知识库" title="AI 知识库：100 篇大模型概念词条、9 个分类、265 条关联，构建期生成概念星图，双链可漫游，零运行时依赖。"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top"><b><a href="https://ai-tools.51moqian.com/">AI 工具导航</a></b><br>21 个分类 242 个站点，国际 / 国内入口切换，即时搜索</td>
-    <td width="50%" align="center" valign="top"><b><a href="https://www.51moqian.com/course-map/">AI 课程地图</a></b><br>Lv0–Lv7 八级学习路线，主线、支线与 Boss 项目收在一页</td>
+    <td width="100%"><a href="https://ai-interview.51moqian.com/"><img src="assets/ai-interview.svg" width="100%" alt="AI 面试题库" title="AI 面试题库：以大模型为主，兼顾编程语言与计算机基础，每题拆成一句话回答、展开细节与追问方向。"></a></td>
+  </tr>
+  <tr>
+    <td width="100%"><a href="https://ai-tools.51moqian.com/"><img src="assets/ai-tools.svg" width="100%" alt="AI 工具导航" title="AI 工具导航：21 个分类、242 个站点，支持国际 / 国内入口切换、即时搜索与明暗主题。"></a></td>
+  </tr>
+  <tr>
+    <td width="100%"><a href="https://www.51moqian.com/course-map/"><img src="assets/ai-course-map.svg" width="100%" alt="AI 课程地图" title="AI 课程地图：Lv0–Lv7 八级 AI 工程师学习路线，主线、支线与 Boss 项目，全部课程章节收在一页。"></a></td>
   </tr>
 </table>
 
