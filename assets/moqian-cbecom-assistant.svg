@@ -14,13 +14,11 @@
     <rect width="760" height="420" fill="url(#dots)"/>
     <circle cx="760" cy="0" r="76" fill="none" stroke="#FFF8EE" opacity="0.16" stroke-width="1.5"/>
     <circle cx="760" cy="0" r="118" fill="none" stroke="#FFF8EE" opacity="0.09" stroke-width="1.5"/>
-    <g transform="translate(56,40)">
-      <rect width="148" height="30" rx="15" fill="none" stroke="#E7C9A8" stroke-opacity="0.85"/>
-      <text x="14" y="20" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="12.5" font-weight="700" letter-spacing="1">企业智能体 · 客服</text>
+    <g transform="translate(56,44)">
+      <rect width="208" height="34" rx="17" fill="none" stroke="#E7C9A8" stroke-opacity="0.85"/>
+      <text x="15" y="23" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="20" font-weight="700" letter-spacing="1">企业智能体 · 客服</text>
     </g>
-    <text x="56" y="180" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="40" font-weight="700" letter-spacing="1">跨境客服智能体</text>
-    <text x="56" y="220" fill="#F6E6D0" opacity="0.85" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">moqian-cbecom-assistant</text>
-    <text x="56" y="252" fill="#FFF8EE" opacity="0.7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13">RAG 问答 · 工具调用 · 风险转人工</text>
+    <text x="56" y="216" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="46" font-weight="700" letter-spacing="1">跨境客服智能体</text>
     <g stroke="#D9BF9A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
       <rect x="500" y="176" width="132" height="124" rx="14"/>
       <path d="M532 176 v-12 a34 34 0 0 1 68 0 v12"/>
@@ -30,11 +28,11 @@
     <circle cx="634" cy="118" r="4.5" fill="#FFF8EE" opacity="0.9"/>
     <circle cx="660" cy="118" r="4.5" fill="#FFF8EE" opacity="0.9"/>
     <circle cx="686" cy="118" r="4.5" fill="#FFF8EE" opacity="0.9"/>
-    <g transform="translate(56,318)">
-      <g transform="rotate(-4 22 22)">
-        <rect width="44" height="44" rx="5" fill="#FFF8EE"/>
-        <rect x="5" y="5" width="34" height="34" rx="3" fill="none" stroke="#C8322D" stroke-opacity="0.8"/>
-        <text x="22" y="28" text-anchor="middle" fill="#C8322D" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="14" font-weight="700">陌阡</text>
+    <g transform="translate(56,316)">
+      <g transform="rotate(-4 26 26)">
+        <rect width="52" height="52" rx="6" fill="#FFF8EE"/>
+        <rect x="6" y="6" width="40" height="40" rx="4" fill="none" stroke="#C8322D" stroke-opacity="0.8"/>
+        <text x="26" y="32" text-anchor="middle" fill="#C8322D" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="16" font-weight="700">陌阡</text>
       </g>
     </g>
   </g>

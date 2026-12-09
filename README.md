@@ -32,6 +32,13 @@
   <a href="https://zhaoxuejie.github.io/dsh-plugin-learning-path/"><img src="assets/dsh-plugin-learning-path.svg" width="48%" alt="插件开发教程 dsh-plugin-learning-path：15 节课与 4 个实战项目"></a>
 </p>
 
+- **[moqian-rag-assistant](https://github.com/zhaoxuejie/moqian-rag-assistant)** —— 制造业设备售后知识助手：RAG 检索 + 证据门 + 引用校验，答案可核验到原文，Docker 一键本地部署
+- **[moqian-cbecom-assistant](https://github.com/zhaoxuejie/moqian-cbecom-assistant)** —— 跨境电商客服智能体：RAG 引用问答、订单与物流工具调用、多语言支持、风险转人工
+- **[moqian-bilitube](https://www.51bilitube.com)** —— 从 3,652 个 B 站 AI 视频里筛出 1,360 个值得看的：分区×时长分位打分 + 模型读弹幕写判断
+- **[moqian-fin-lens](https://github.com/zhaoxuejie/moqian-fin-lens)** —— A 股年报 PDF 解析：三表、20 项核心指标、11 张趋势图，每个数字都能溯源到原文页码
+- **[moqian-wendy-translator](https://github.com/zhaoxuejie/moqian-wendy-translator)** —— 给女儿做的英语学习应用：智能翻译、词典、单词本、AI 对话「小语」与单词游戏，支持语音输入与 OCR
+- **[dsh-plugin-learning-path](https://zhaoxuejie.github.io/dsh-plugin-learning-path/)** —— DeepSeek Harness 插件开发在线教程：15 节课 + 4 个实战项目 + 发布课，纯静态零构建
+
 其余 DSH 插件见 [moqian-dsh-plugin-list](https://github.com/zhaoxuejie/moqian-dsh-plugin-list)。协议：`moqian-rag-assistant`、`moqian-cbecom-assistant` 为 Apache-2.0，其余为 MIT。
 
 ### 推荐先读
