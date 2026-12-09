@@ -4,7 +4,7 @@
 
 北京 · [博客](https://www.51moqian.com) · [关于我](https://www.51moqian.com/about) · 公众号「陌阡的Agent笔记」
 
-**从哪开始：** 想跑通一个 RAG → [售后知识助手](https://github.com/zhaoxuejie/moqian-rag-assistant)（Docker 一键）· 想学插件开发 → [在线教程](https://zhaoxuejie.github.io/dsh-plugin-learning-path/) · 只想读代码 → [Agent Harness](https://github.com/zhaoxuejie/moqian-agent-harness)
+**从哪开始：** 想跑通一个 RAG → [售后知识助手](https://github.com/zhaoxuejie/moqian-rag-assistant)（Docker 一键）· 想学插件开发 → [在线教程](https://zhaoxuejie.github.io/dsh-plugin-learning-path/) · 想看完整产品代码 → [跨境客服智能体](https://github.com/zhaoxuejie/moqian-cbecom-assistant)
 
 ---
 
@@ -19,12 +19,18 @@
 
 ### 精选开源
 
-- **[moqian-rag-assistant](https://github.com/zhaoxuejie/moqian-rag-assistant)** —— 制造业设备售后知识助手，答案可核验到原文，Docker 一键部署
-- **[moqian-cbecom-assistant](https://github.com/zhaoxuejie/moqian-cbecom-assistant)** —— 跨境电商客服智能体：引用问答、订单物流工具调用、风险转人工
-- **[moqian-bilitube](https://www.51bilitube.com)** —— 3,652 个 B 站 AI 视频里筛出 1,360 个值得看的
-- **[moqian-fin-lens](https://github.com/zhaoxuejie/moqian-fin-lens)** —— A 股年报 PDF 转财务视图，20 项指标每个数字溯源到原文页码
-- **[moqian-wendy-translator](https://github.com/zhaoxuejie/moqian-wendy-translator)** —— 给女儿做的英语学习应用：翻译、单词本、AI 对话与单词游戏
-- **[dsh-plugin-learning-path](https://zhaoxuejie.github.io/dsh-plugin-learning-path/)** —— DSH 插件开发在线教程：15 节课 + 4 个实战项目
+<p align="center">
+  <a href="https://github.com/zhaoxuejie/moqian-rag-assistant"><img src="assets/moqian-rag-assistant.svg" width="48%" alt="售后知识助手 moqian-rag-assistant：RAG 检索与引用校验，Docker 一键部署"></a>
+  <a href="https://github.com/zhaoxuejie/moqian-cbecom-assistant"><img src="assets/moqian-cbecom-assistant.svg" width="48%" alt="跨境客服智能体 moqian-cbecom-assistant：RAG 问答、工具调用与风险转人工"></a>
+</p>
+<p align="center">
+  <a href="https://www.51bilitube.com"><img src="assets/moqian-bilitube.svg" width="48%" alt="B 站 AI 视频榜 moqian-bilitube：3,652 个视频筛出 1,360 个"></a>
+  <a href="https://github.com/zhaoxuejie/moqian-fin-lens"><img src="assets/moqian-fin-lens.svg" width="48%" alt="财报透视 moqian-fin-lens：三表与 20 项指标，每个数字可溯源"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/zhaoxuejie/moqian-wendy-translator"><img src="assets/moqian-wendy-translator.svg" width="48%" alt="温蒂英语 moqian-wendy-translator：翻译、单词本、AI 对话与单词游戏"></a>
+  <a href="https://zhaoxuejie.github.io/dsh-plugin-learning-path/"><img src="assets/dsh-plugin-learning-path.svg" width="48%" alt="插件开发教程 dsh-plugin-learning-path：15 节课与 4 个实战项目"></a>
+</p>
 
 其余 DSH 插件见 [moqian-dsh-plugin-list](https://github.com/zhaoxuejie/moqian-dsh-plugin-list)。协议：`moqian-rag-assistant`、`moqian-cbecom-assistant` 为 Apache-2.0，其余为 MIT。
 

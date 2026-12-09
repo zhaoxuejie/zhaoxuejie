@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="财报透视 moqian-fin-lens">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6E3A5F"/>
+      <stop offset="1" stop-color="#43213A"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#FFFFFF" opacity="0.12"/>
+    </pattern>
+    <clipPath id="card"><rect width="760" height="420" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="760" height="420" fill="url(#bg)"/>
+    <rect width="760" height="420" fill="url(#dots)"/>
+    <circle cx="760" cy="0" r="76" fill="none" stroke="#FFF8EE" opacity="0.16" stroke-width="1.5"/>
+    <circle cx="760" cy="0" r="118" fill="none" stroke="#FFF8EE" opacity="0.09" stroke-width="1.5"/>
+    <g transform="translate(56,40)">
+      <rect width="132" height="30" rx="15" fill="none" stroke="#E7C9A8" stroke-opacity="0.85"/>
+      <text x="14" y="20" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="12.5" font-weight="700" letter-spacing="1">数据工具 · 财报</text>
+    </g>
+    <text x="56" y="180" fill="#FFF8EE" font-family="'Songti SC','STSong','Noto Serif SC','Source Han Serif SC','SimSun',Georgia,serif" font-size="40" font-weight="700" letter-spacing="1">财报透视</text>
+    <text x="56" y="220" fill="#F6E6D0" opacity="0.85" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">moqian-fin-lens</text>
+    <text x="56" y="252" fill="#FFF8EE" opacity="0.72" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="13">三表 · 20 项指标 · 每个数字可溯源</text>
+    <rect x="480" y="236" width="30" height="56" rx="4" fill="#D9BF9A" opacity="0.3"/>
+    <rect x="522" y="188" width="30" height="104" rx="4" fill="#D9BF9A" opacity="0.42"/>
+    <rect x="564" y="212" width="30" height="80" rx="4" fill="#D9BF9A" opacity="0.36"/>
+    <rect x="606" y="160" width="30" height="132" rx="4" fill="#D9BF9A" opacity="0.5"/>
+    <polyline points="495,222 537,168 579,194 621,142" fill="none" stroke="#FFF8EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    <circle cx="621" cy="142" r="7" fill="#C8322D"/>
+    <g transform="translate(56,318)">
+      <g transform="rotate(-4 22 22)">
+        <rect width="44" height="44" rx="5" fill="#C8322D"/>
+        <rect x="5" y="5" width="34" height="34" rx="3" fill="none" stroke="#FFF4EA" stroke-opacity="0.75"/>
+        <text x="22" y="28" text-anchor="middle" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="14" font-weight="700">陌阡</text>
+      </g>
+    </g>
+  </g>
+</svg>
