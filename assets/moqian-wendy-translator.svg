@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="温蒂英语 moqian-wendy-translator">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#B9692A"/>
-      <stop offset="1" stop-color="#7A4013"/>
+      <stop offset="0" stop-color="#8E2A3A"/>
+      <stop offset="1" stop-color="#5A1623"/>
     </linearGradient>
     <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1.1" fill="#FFFFFF" opacity="0.12"/>
@@ -25,12 +25,12 @@
     <path d="M548 288 L604 144 L660 288" fill="none" stroke="#D9BF9A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M570 234 H638" fill="none" stroke="#D9BF9A" stroke-width="4" stroke-linecap="round"/>
     <rect x="548" y="312" width="112" height="5" rx="2.5" fill="#FFF8EE" opacity="0.35"/>
-    <path d="M698 112 v22 M687 123 h22" fill="none" stroke="#C8322D" stroke-width="3" stroke-linecap="round"/>
+    <path d="M698 112 v22 M687 123 h22" fill="none" stroke="#EF7A6C" stroke-width="3" stroke-linecap="round"/>
     <g transform="translate(56,306)">
       <g transform="rotate(-4 26 26)">
-        <rect width="52" height="52" rx="6" fill="#C8322D"/>
-        <rect x="6" y="6" width="40" height="40" rx="4" fill="none" stroke="#FFF4EA" stroke-opacity="0.75"/>
-        <text x="26" y="32" text-anchor="middle" fill="#FFF4EA" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="16" font-weight="700">陌阡</text>
+        <rect width="52" height="52" rx="6" fill="#FFF8EE"/>
+        <rect x="6" y="6" width="40" height="40" rx="4" fill="none" stroke="#8E2A3A" stroke-opacity="0.8"/>
+        <text x="26" y="32" text-anchor="middle" fill="#8E2A3A" font-family="'Songti SC','STSong','Noto Serif SC','SimSun',Georgia,serif" font-size="16" font-weight="700">陌阡</text>
       </g>
     </g>
   </g>
