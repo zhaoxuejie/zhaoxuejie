@@ -38,6 +38,6 @@
 
     <line x1="64" y1="474" x2="1136" y2="474" stroke="#1F1C1A" stroke-opacity="0.14"/>
     <text x="64" y="506" fill="#8A8078" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" letter-spacing="1">主线 / 支线 / Boss 项目 / 逐级展开</text>
-    <text x="1136" y="506" text-anchor="end" fill="#5C544D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="0.5">51moqian.com/course-map</text>
+    <text x="1136" y="506" text-anchor="end" fill="#5C544D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="0.5"><tspan fill="#B8322B" font-size="9" dy="-1">■</tspan> 51moqian.com/course-map</text>
   </g>
 </svg>
