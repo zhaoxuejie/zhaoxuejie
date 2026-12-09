@@ -72,18 +72,18 @@
 
 ### AI 课程路线
 
-**Lv0 新手村**　AI 工具上手、AI Agent 科普、Markdown 实用教程、Git 与命令行
+**Lv0 新手村**　[AI 工具上手](https://www.51moqian.com/notes/ai-tools/)、[AI Agent 科普](https://www.51moqian.com/notes/aiagent/)、[Markdown 实用教程](https://www.51moqian.com/notes/markdown/)、[Git 与命令行](https://www.51moqian.com/notes/git-cli/)
 
-**Lv1 编程基础**　Python 零基础、HTTP 与 JSON、Node.js 后端视角、TypeScript、SQL 与数据库
+**Lv1 编程基础**　[Python 零基础](https://www.51moqian.com/notes/python/)、[HTTP 与 JSON](https://www.51moqian.com/notes/http-json/)、[Node.js 后端视角](https://www.51moqian.com/notes/nodejs/)、[TypeScript](https://www.51moqian.com/notes/typescript/)、[SQL 与数据库](https://www.51moqian.com/notes/sql/)
 
-**Lv2 调用大模型**　Prompt 工程、大模型 API 调用、结构化输出与 Function Calling、本地部署 Ollama
+**Lv2 调用大模型**　[Prompt 工程](https://www.51moqian.com/notes/prompt/)、[大模型 API 调用](https://www.51moqian.com/notes/llm-api/)、[结构化输出与 Function Calling](https://www.51moqian.com/notes/function-calling/)、[本地部署 Ollama](https://www.51moqian.com/notes/local-llm/)
 
-**Lv3 后端工程化**　FastAPI 实战、Docker 从基础到生产、Flask 速成、Redis 缓存与队列、向量数据库
+**Lv3 后端工程化**　[FastAPI 实战](https://www.51moqian.com/notes/fastapi/)、[Docker 从基础到生产](https://www.51moqian.com/notes/docker/)、[Flask 速成](https://www.51moqian.com/notes/flask/)、[Redis 缓存与队列](https://www.51moqian.com/notes/redis/)、[向量数据库](https://www.51moqian.com/notes/vector-db/)
 
-**Lv4 AI 应用框架**　LangChain 入门到 RAG、RAG 系统从零搭建、LangGraph 图编排、MCP 协议、AI Agent 前端开发
+**Lv4 AI 应用框架**　[LangChain 入门到 RAG](https://www.51moqian.com/notes/langchain/)、[RAG 系统从零搭建](https://www.51moqian.com/notes/rag/)、[LangGraph 图编排](https://www.51moqian.com/notes/langgraph/)、[MCP 协议](https://www.51moqian.com/notes/mcp/)、[AI Agent 前端开发](https://www.51moqian.com/notes/aiagent-mjs/)
 
-**Lv5 全栈产品化**　AI 对话前端、VibeCoding：用 AI 写软件、部署上线与成本控制
+**Lv5 全栈产品化**　[AI 对话前端](https://www.51moqian.com/notes/ai-chat-ui/)、[VibeCoding：用 AI 写软件](https://www.51moqian.com/notes/vibecoding/)、[部署上线与成本控制](https://www.51moqian.com/notes/deploy-cost/)
 
-**Lv6 原理与模型**　Transformer 原理、HuggingFace 上手、微调 LoRA / PEFT、量化与推理部署、多模态入门、实操部署私有小模型
+**Lv6 原理与模型**　[Transformer 原理](https://www.51moqian.com/notes/transformer/)、[HuggingFace 上手](https://www.51moqian.com/notes/huggingface/)、[微调 LoRA / PEFT](https://www.51moqian.com/notes/lora-peft/)、[量化与推理部署](https://www.51moqian.com/notes/quantization/)、[多模态入门](https://www.51moqian.com/notes/multimodal/)、[实操部署私有小模型](https://www.51moqian.com/notes/lv6-capstone/)
 
-**Lv7 大神**　评测 Evals、LLMOps、AI 安全、从零训练小模型
+**Lv7 大神**　[评测 Evals](https://www.51moqian.com/notes/evals/)、[LLMOps](https://www.51moqian.com/notes/llmops/)、[AI 安全](https://www.51moqian.com/notes/ai-security/)、[从零训练小模型](https://www.51moqian.com/notes/train-small-model/)
