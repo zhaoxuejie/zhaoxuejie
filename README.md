@@ -22,13 +22,9 @@
 - **[moqian-rag-assistant](https://github.com/zhaoxuejie/moqian-rag-assistant)** —— 制造业设备售后知识助手，答案可核验到原文，Docker 一键部署
 - **[moqian-cbecom-assistant](https://github.com/zhaoxuejie/moqian-cbecom-assistant)** —— 跨境电商客服智能体：引用问答、订单物流工具调用、风险转人工
 - **[moqian-bilitube](https://www.51bilitube.com)** —— 3,652 个 B 站 AI 视频里筛出 1,360 个值得看的
-- **[moqian-agent-harness](https://github.com/zhaoxuejie/moqian-agent-harness)** —— 不依赖框架，29 个阶段手写 Agent 运行循环、工具、MCP 与记忆
 - **[moqian-fin-lens](https://github.com/zhaoxuejie/moqian-fin-lens)** —— A 股年报 PDF 转财务视图，20 项指标每个数字溯源到原文页码
 - **[moqian-wendy-translator](https://github.com/zhaoxuejie/moqian-wendy-translator)** —— 给女儿做的英语学习应用：翻译、单词本、AI 对话与单词游戏
-- **[moqian-ai-template](https://github.com/zhaoxuejie/moqian-ai-template)** —— AI Agent 工程治理模板，文档闸门与任务卡齐全，克隆即用
-- **[dsh-plugin-tool-guard](https://github.com/zhaoxuejie/dsh-plugin-tool-guard)** —— DSH 工具调用安全守卫：危险命令拦截、白名单与审批审计
 - **[dsh-plugin-learning-path](https://zhaoxuejie.github.io/dsh-plugin-learning-path/)** —— DSH 插件开发在线教程：15 节课 + 4 个实战项目
-- **[lumen-68](https://zhaoxuejie.github.io/lumen-68/)** —— 68 键机械键盘的交互式 3D 产品页，Three.js + Vite
 
 其余 DSH 插件见 [moqian-dsh-plugin-list](https://github.com/zhaoxuejie/moqian-dsh-plugin-list)。协议：`moqian-rag-assistant`、`moqian-cbecom-assistant` 为 Apache-2.0，其余为 MIT。
 
