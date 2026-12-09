@@ -69,3 +69,21 @@
 - 博客：[www.51moqian.com](https://www.51moqian.com) —— 工程实战 / 学习笔记 / 行业前瞻 / GitHub 宝藏 / 浮生札记
 - 公众号：陌阡的Agent笔记（[扫码关注](https://www.51moqian.com/wechat-qrcode.jpg)）
 - 邮箱：见博客 [关于我](https://www.51moqian.com/about)
+
+### AI 课程路线
+
+**Lv0 新手村**　AI 工具上手、AI Agent 科普、Markdown 实用教程、Git 与命令行
+
+**Lv1 编程基础**　Python 零基础、HTTP 与 JSON、Node.js 后端视角、TypeScript、SQL 与数据库
+
+**Lv2 调用大模型**　Prompt 工程、大模型 API 调用、结构化输出与 Function Calling、本地部署 Ollama
+
+**Lv3 后端工程化**　FastAPI 实战、Docker 从基础到生产、Flask 速成、Redis 缓存与队列、向量数据库
+
+**Lv4 AI 应用框架**　LangChain 入门到 RAG、RAG 系统从零搭建、LangGraph 图编排、MCP 协议、AI Agent 前端开发
+
+**Lv5 全栈产品化**　AI 对话前端、VibeCoding：用 AI 写软件、部署上线与成本控制
+
+**Lv6 原理与模型**　Transformer 原理、HuggingFace 上手、微调 LoRA / PEFT、量化与推理部署、多模态入门、实操部署私有小模型
+
+**Lv7 大神**　评测 Evals、LLMOps、AI 安全、从零训练小模型
